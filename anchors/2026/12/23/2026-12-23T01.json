@@ -1,0 +1,7 @@
+{
+  "period_hours": 1,
+  "period_start": "2026-12-23T01:00:00+09:00",
+  "prev_root": "1e1acdc653d467b85f652f3bf4a3ec74d328bb7a5675d60f006ca7270bb276bb",
+  "root": "fee79ff1e08df4ad89577e4f299dd2cfd41ce0fd07808e881d1327c0caa709af",
+  "schema": "ht-anchor-1"
+}
